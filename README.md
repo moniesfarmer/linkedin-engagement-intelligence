@@ -1,5 +1,5 @@
 # 📊 LinkedIn Engagement Intelligence System
-### Brand Publicity & Social Media Analytics Project — Solomon Uche
+### Brand Publicity & Social Media Analytics Project
 
 > **Mission:** Use real LinkedIn engagement data to build a predictive model that controls, boosts, and forecasts social media engagement — starting with personal brand analytics and scaling to a generalizable framework.
 
